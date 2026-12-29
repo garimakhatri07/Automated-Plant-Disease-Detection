@@ -148,6 +148,10 @@ It provides a visual explanation of the model's output but does not represent pr
 - Add more plant species and disease categories.
 - Complete cloud deployment.
 - Explore additional model architectures and performance optimization.
+ 
+## 🚀 Live Demo
+
+**[Click here to access the deployed application](https://automated-plant-disease-detection-dgrehmduehwsqlszyq45fg.streamlit.app/)**
 
 ## 👩‍💻 Author
 
